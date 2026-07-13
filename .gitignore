@@ -1,0 +1,18 @@
+# Local .terraform directories
+.terraform/
+
+# .tfstate files
+*.tfstate
+*.tfstate.backup
+
+# Crash log files
+crash.log
+crash.*.log
+
+# CLI config files
+.terraformrc
+terraform.rc
+
+# Provider lock files that aren't needed in the repo
+# (The lock file IS useful for reproducibility, keep it)
+# .terraform.lock.hcl
